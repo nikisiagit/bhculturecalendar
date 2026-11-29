@@ -1671,6 +1671,14 @@
 /event/405f9c4288ed802d89e0f92a6bc3714f    /venues/pavilion-dance-south-west    301
 /event/408f9c4288ed8023ad9be8fa91770bbe    /venues/russell-cotes-art-gallery-museum    301
 /event/40df9c4288ed80f48031f2a7f529451b    /venues/lighthouse-poole    301
+/event/40df9c4288ed8021b169fb33efc9108d    /venues/lighthouse-poole    301
+/event/40df9c4288ed8090a3b4e73519f52e95    /venues/lighthouse-poole    301
+/event/40df9c4288ed80678c30d4c156d3b636    /venues/lighthouse-poole    301
+/event/40df9c4288ed808c8b0dcc9ca2cd7bf0    /venues/lighthouse-poole    301
+/event/403f9c4288ed80bf972af77fda2a5a3e    /venues/allendale-centre-wimborne    301
+/event/40df9c4288ed80fdaae3d7cb2267c4b0    /venues/lighthouse-poole    301
+/event/405f9c4288ed80d59ca4c1904e1282e4    /venues/bournemouth-international-centre-bic    301
+/event/3d6f9c4288ed80888a18e6fca863ca7c    /venues/canvas    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1897,14 +1905,6 @@
 /event/415f9c4288ed8069ac62d9c0d4aac869    /venues/rex-cinema    301
 /event/415f9c4288ed8089a6c4c01b2c87b8f0    /venues/rex-cinema    301
 /event/415f9c4288ed8072a4d4d16bb2d3357e    /venues/rex-cinema    301
-/event/415f9c4288ed80679651f9c84bd033c2    /venues/rex-cinema    301
-/event/415f9c4288ed80f596fdcf2ae19eb1ed    /venues/rex-cinema    301
-/event/415f9c4288ed80a5bbf0df1884898b6e    /venues/rex-cinema    301
-/event/416f9c4288ed80ef81a1f58efa6c894e    /venues/regent-centre-christchurch    301
-/event/416f9c4288ed80328b8afd3ac0aa04ea    /venues/regent-centre-christchurch    301
-/event/416f9c4288ed80cca8a8f457de51ee79    /venues/regent-centre-christchurch    301
-/event/416f9c4288ed80b190bdca0eb0841906    /venues/the-mowlem    301
-/event/416f9c4288ed805db082c773d8a785dd    /venues/regent-centre-christchurch    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
