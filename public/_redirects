@@ -1679,6 +1679,9 @@
 /event/40df9c4288ed80fdaae3d7cb2267c4b0    /venues/lighthouse-poole    301
 /event/405f9c4288ed80d59ca4c1904e1282e4    /venues/bournemouth-international-centre-bic    301
 /event/3d6f9c4288ed80888a18e6fca863ca7c    /venues/canvas    301
+/event/40df9c4288ed802987ebcb4f309c72a4    /venues/lighthouse-poole    301
+/event/40df9c4288ed8081967fd5c009614415    /venues/lighthouse-poole    301
+/event/3ebf9c4288ed80419eead40079dde9fb    /venues/the-four-hoursemen-pub    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1861,10 +1864,12 @@
 /event/3e5f9c4288ed80eeb8bfde541b9093d1    /venues/the-gallery-upstairs-upton-country-park    301
 /event/3e4f9c4288ed801d98dbc8e21c85c25d    /venues/pokesdown-gallery    301
 /event/407f9c4288ed8093a2b0ef2a6b4f1994    /venues/fine-foundation-gallery-durlston-country-park    301
+/event/3e7f9c4288ed8051bc17cb6c648936b3    /venues/russell-cotes-art-gallery-museum    301
 /event/3e4f9c4288ed804f9752d35f4eafccc6    /venues/pokesdown-gallery    301
 /event/3e4f9c4288ed80ccb357d0cbf159f38e    /venues/sandy-hill-arts    301
 /event/403f9c4288ed80a0b676d3cb31daddde    /venues/gather-dolphin-shopping-centre    301
 /event/404f9c4288ed80b1a65dd980c1b10ef5    /venues/hatch-gallery    301
+/event/40df9c4288ed80fc999de488bb1bb527    /venues/auger-collective    301
 /event/3fef9c4288ed809db5e2cb90738b3ed6    /venues/walford-mill    301
 /event/401f9c4288ed809fb0c9ea07978a1717    /venues/the-gallery-upstairs-upton-country-park    301
 /event/370f9c4288ed80049379ea08ec21c36b    /venues/the-mowlem    301
@@ -1873,6 +1878,7 @@
 /event/403f9c4288ed803a9133d3e09cf17412    /venues/gather-dolphin-shopping-centre    301
 /event/401f9c4288ed8059bd60d27d44501cb7    /venues/the-gallery-upstairs-upton-country-park    301
 /event/404f9c4288ed807d915bff115a7ce0ad    /venues/pokesdown-gallery    301
+/event/3fef9c4288ed80e8b16dcfe0fa09b421    /venues/walford-mill    301
 /event/3aff9c4288ed80679cd5e2cc515b049e    /venues/pamphill-village-hall    301
 /event/415f9c4288ed8060ba04f1427d7225fc    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80ee972cccd9abd7960a    /venues/rex-cinema    301
@@ -1899,12 +1905,6 @@
 /event/415f9c4288ed80c5acf7c0a7ea04c1da    /venues/rex-cinema    301
 /event/415f9c4288ed80c0881bf4be3d8fd43a    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80fd9cf6eb49228d303f    /venues/rex-cinema    301
-/event/415f9c4288ed80a2a5e4e9d7369384b6    /venues/rex-cinema    301
-/event/415f9c4288ed80c8a7e5fb22cb46081b    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80bca210d09fe89dd4b6    /venues/rex-cinema    301
-/event/415f9c4288ed8069ac62d9c0d4aac869    /venues/rex-cinema    301
-/event/415f9c4288ed8089a6c4c01b2c87b8f0    /venues/rex-cinema    301
-/event/415f9c4288ed8072a4d4d16bb2d3357e    /venues/rex-cinema    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
