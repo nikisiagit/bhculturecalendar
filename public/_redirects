@@ -1684,6 +1684,7 @@
 /event/3ebf9c4288ed80419eead40079dde9fb    /venues/the-four-hoursemen-pub    301
 /event/40df9c4288ed80e6b187c06efa0cdfde    /venues/lighthouse-poole    301
 /event/40df9c4288ed80af9618e4027b0afbef    /venues/lighthouse-poole    301
+/event/3c5f9c4288ed80bea00ad0b4ab02149c    /venues/camden-bar    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1877,6 +1878,7 @@
 /event/370f9c4288ed80049379ea08ec21c36b    /venues/the-mowlem    301
 /event/404f9c4288ed80b4aa36f3014b37002c    /venues/pokesdown-gallery    301
 /event/3fef9c4288ed8033b3e6c9b2599d35cb    /venues/coda-music-and-arts-trust    301
+/event/407f9c4288ed801aa05cd658d5e34363    /venues/fine-foundation-gallery-durlston-country-park    301
 /event/403f9c4288ed803a9133d3e09cf17412    /venues/gather-dolphin-shopping-centre    301
 /event/401f9c4288ed8059bd60d27d44501cb7    /venues/the-gallery-upstairs-upton-country-park    301
 /event/404f9c4288ed807d915bff115a7ce0ad    /venues/pokesdown-gallery    301
@@ -1903,8 +1905,6 @@
 /event/415f9c4288ed80eb8280e6fc8eb1c1d9    /venues/the-mowlem    301
 /event/415f9c4288ed8021a32cc02c384ebca2    /venues/rex-cinema    301
 /event/415f9c4288ed8064acb7c35e9d326fd0    /venues/rex-cinema    301
-/event/415f9c4288ed80b6b8cad85407ffc329    /venues/rex-cinema    301
-/event/415f9c4288ed80c5acf7c0a7ea04c1da    /venues/rex-cinema    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
