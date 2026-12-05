@@ -1685,6 +1685,7 @@
 /event/40df9c4288ed80e6b187c06efa0cdfde    /venues/lighthouse-poole    301
 /event/40df9c4288ed80af9618e4027b0afbef    /venues/lighthouse-poole    301
 /event/3c5f9c4288ed80bea00ad0b4ab02149c    /venues/camden-bar    301
+/event/3a7f9c4288ed807098d7d9bde2c1fefe    /venues/the-barrington-arts-and-community-centre    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1866,6 +1867,7 @@
 /event/3e8f9c4288ed801191a3e61852af73a0    /venues/the-old-school-house    301
 /event/3e5f9c4288ed80eeb8bfde541b9093d1    /venues/the-gallery-upstairs-upton-country-park    301
 /event/3e4f9c4288ed801d98dbc8e21c85c25d    /venues/pokesdown-gallery    301
+/event/3e5f9c4288ed804080d3f20fdd074e4f    /venues/aub-the-gallery    301
 /event/407f9c4288ed8093a2b0ef2a6b4f1994    /venues/fine-foundation-gallery-durlston-country-park    301
 /event/3e7f9c4288ed8051bc17cb6c648936b3    /venues/russell-cotes-art-gallery-museum    301
 /event/3e4f9c4288ed804f9752d35f4eafccc6    /venues/pokesdown-gallery    301
@@ -1903,8 +1905,6 @@
 /event/415f9c4288ed8089a211cbd6dbc566c3    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80a484f6f6ec57032ab8    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80eb8280e6fc8eb1c1d9    /venues/the-mowlem    301
-/event/415f9c4288ed8021a32cc02c384ebca2    /venues/rex-cinema    301
-/event/415f9c4288ed8064acb7c35e9d326fd0    /venues/rex-cinema    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
