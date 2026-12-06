@@ -1686,6 +1686,11 @@
 /event/40df9c4288ed80af9618e4027b0afbef    /venues/lighthouse-poole    301
 /event/3c5f9c4288ed80bea00ad0b4ab02149c    /venues/camden-bar    301
 /event/3a7f9c4288ed807098d7d9bde2c1fefe    /venues/the-barrington-arts-and-community-centre    301
+/event/40df9c4288ed80198e8cd4437dfed6eb    /venues/auger-collective    301
+/event/40df9c4288ed8001a4fefedde0422ab4    /venues/lighthouse-poole    301
+/event/40df9c4288ed806c9e80edbf2ccde9d3    /venues/lighthouse-poole    301
+/event/40df9c4288ed8063af36e1e7cc4c20e7    /venues/lighthouse-poole    301
+/event/3d6f9c4288ed80768e7ed54a9971986f    /venues/canvas    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1886,6 +1891,7 @@
 /event/404f9c4288ed807d915bff115a7ce0ad    /venues/pokesdown-gallery    301
 /event/3fef9c4288ed80e8b16dcfe0fa09b421    /venues/walford-mill    301
 /event/3aff9c4288ed80679cd5e2cc515b049e    /venues/pamphill-village-hall    301
+/event/410f9c4288ed805eadbcf786b002be3c    /venues/ete-westbourne    301
 /event/415f9c4288ed8060ba04f1427d7225fc    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80ee972cccd9abd7960a    /venues/rex-cinema    301
 /event/415f9c4288ed80979b4cc9c5a56c49cc    /venues/regent-centre-christchurch    301
@@ -1899,12 +1905,6 @@
 /event/415f9c4288ed80788395c6372016ff43    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80fc9720c7abe8cd15cb    /venues/the-mowlem    301
 /event/415f9c4288ed80db8ebfed8e42ca15ea    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed803daa8ac972939950ea    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80a8a3b7f83aa9a3cc91    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80ab9c79f116bb9dd913    /venues/the-mowlem    301
-/event/415f9c4288ed8089a211cbd6dbc566c3    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80a484f6f6ec57032ab8    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80eb8280e6fc8eb1c1d9    /venues/the-mowlem    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
