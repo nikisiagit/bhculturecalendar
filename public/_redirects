@@ -1691,6 +1691,8 @@
 /event/40df9c4288ed806c9e80edbf2ccde9d3    /venues/lighthouse-poole    301
 /event/40df9c4288ed8063af36e1e7cc4c20e7    /venues/lighthouse-poole    301
 /event/3d6f9c4288ed80768e7ed54a9971986f    /venues/canvas    301
+/event/40df9c4288ed80c4ab5dcc106e5f4520    /venues/lighthouse-poole    301
+/event/40df9c4288ed808a824bd62a90fcad25    /venues/lighthouse-poole    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1875,6 +1877,8 @@
 /event/3e5f9c4288ed804080d3f20fdd074e4f    /venues/aub-the-gallery    301
 /event/407f9c4288ed8093a2b0ef2a6b4f1994    /venues/fine-foundation-gallery-durlston-country-park    301
 /event/3e7f9c4288ed8051bc17cb6c648936b3    /venues/russell-cotes-art-gallery-museum    301
+/event/403f9c4288ed8030a461f94808b67a5f    /venues/red-house-museum-and-gardens    301
+/event/3e7f9c4288ed80e6b448f6e9d029ccd4    /venues/red-house-museum-and-gardens    301
 /event/3e4f9c4288ed804f9752d35f4eafccc6    /venues/pokesdown-gallery    301
 /event/3e4f9c4288ed80ccb357d0cbf159f38e    /venues/sandy-hill-arts    301
 /event/403f9c4288ed80a0b676d3cb31daddde    /venues/gather-dolphin-shopping-centre    301
@@ -1901,10 +1905,6 @@
 /event/415f9c4288ed80c78269c04539b14c50    /venues/the-mowlem    301
 /event/415f9c4288ed80758e17f61281c5e4e0    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80c199ffce9b35997667    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed805697e3c4eeec674e33    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80788395c6372016ff43    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80fc9720c7abe8cd15cb    /venues/the-mowlem    301
-/event/415f9c4288ed80db8ebfed8e42ca15ea    /venues/regent-centre-christchurch    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
