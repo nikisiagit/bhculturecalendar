@@ -1695,6 +1695,8 @@
 /event/40df9c4288ed808a824bd62a90fcad25    /venues/lighthouse-poole    301
 /event/408f9c4288ed806e87d1f5b8555243cd    /venues/bransgore-village-hall    301
 /event/40bf9c4288ed809a93c7c5892cbc9717    /venues/the-mowlem    301
+/event/3e7f9c4288ed80e28a1ccc3ca5921788    /venues/russell-cotes-art-gallery-museum    301
+/event/3e7f9c4288ed80a99cd4e2ddffcf13a4    /venues/russell-cotes-art-gallery-museum    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1903,8 +1905,6 @@
 /event/415f9c4288ed80979b4cc9c5a56c49cc    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80ad9499e5410d64f014    /venues/the-mowlem    301
 /event/415f9c4288ed806cb66fdc946b01e701    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80e8b33ef004a260e09e    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80c78269c04539b14c50    /venues/the-mowlem    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
