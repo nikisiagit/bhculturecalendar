@@ -1697,6 +1697,9 @@
 /event/40bf9c4288ed809a93c7c5892cbc9717    /venues/the-mowlem    301
 /event/3e7f9c4288ed80e28a1ccc3ca5921788    /venues/russell-cotes-art-gallery-museum    301
 /event/3e7f9c4288ed80a99cd4e2ddffcf13a4    /venues/russell-cotes-art-gallery-museum    301
+/event/306f9c4288ed80b2a2d1f03c2304fa6a    /venues/forest-arts-centre    301
+/event/3a7f9c4288ed804a9b82f3220505954e    /venues/the-barn-ringwood    301
+/event/3a7f9c4288ed80b3aaa8ffcecc2a5e04    /venues/fishermans-haunt    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1902,9 +1905,6 @@
 /event/410f9c4288ed805eadbcf786b002be3c    /venues/ete-westbourne    301
 /event/415f9c4288ed8060ba04f1427d7225fc    /venues/regent-centre-christchurch    301
 /event/415f9c4288ed80ee972cccd9abd7960a    /venues/rex-cinema    301
-/event/415f9c4288ed80979b4cc9c5a56c49cc    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80ad9499e5410d64f014    /venues/the-mowlem    301
-/event/415f9c4288ed806cb66fdc946b01e701    /venues/regent-centre-christchurch    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
