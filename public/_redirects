@@ -1700,6 +1700,10 @@
 /event/306f9c4288ed80b2a2d1f03c2304fa6a    /venues/forest-arts-centre    301
 /event/3a7f9c4288ed804a9b82f3220505954e    /venues/the-barn-ringwood    301
 /event/3a7f9c4288ed80b3aaa8ffcecc2a5e04    /venues/fishermans-haunt    301
+/event/40df9c4288ed80d2896fcd42cdb1619a    /venues/lighthouse-poole    301
+/event/40df9c4288ed800693c5e573f6dab797    /venues/lighthouse-poole    301
+/event/3a7f9c4288ed80429cd1c35015f05f17    /venues/lighthouse-poole    301
+/event/3d6f9c4288ed80d19d64fc930d184fd7    /venues/canvas    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1901,10 +1905,6 @@
 /event/401f9c4288ed8059bd60d27d44501cb7    /venues/the-gallery-upstairs-upton-country-park    301
 /event/404f9c4288ed807d915bff115a7ce0ad    /venues/pokesdown-gallery    301
 /event/3fef9c4288ed80e8b16dcfe0fa09b421    /venues/walford-mill    301
-/event/3aff9c4288ed80679cd5e2cc515b049e    /venues/pamphill-village-hall    301
-/event/410f9c4288ed805eadbcf786b002be3c    /venues/ete-westbourne    301
-/event/415f9c4288ed8060ba04f1427d7225fc    /venues/regent-centre-christchurch    301
-/event/415f9c4288ed80ee972cccd9abd7960a    /venues/rex-cinema    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
