@@ -1704,6 +1704,8 @@
 /event/40df9c4288ed800693c5e573f6dab797    /venues/lighthouse-poole    301
 /event/3a7f9c4288ed80429cd1c35015f05f17    /venues/lighthouse-poole    301
 /event/3d6f9c4288ed80d19d64fc930d184fd7    /venues/canvas    301
+/event/40df9c4288ed8022a44ef90f0186414a    /venues/lighthouse-poole    301
+/event/40df9c4288ed80139ecddd7b3b3376fe    /venues/lighthouse-poole    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1903,8 +1905,6 @@
 /event/407f9c4288ed801aa05cd658d5e34363    /venues/fine-foundation-gallery-durlston-country-park    301
 /event/403f9c4288ed803a9133d3e09cf17412    /venues/gather-dolphin-shopping-centre    301
 /event/401f9c4288ed8059bd60d27d44501cb7    /venues/the-gallery-upstairs-upton-country-park    301
-/event/404f9c4288ed807d915bff115a7ce0ad    /venues/pokesdown-gallery    301
-/event/3fef9c4288ed80e8b16dcfe0fa09b421    /venues/walford-mill    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
