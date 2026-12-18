@@ -1708,6 +1708,7 @@
 /event/40df9c4288ed80139ecddd7b3b3376fe    /venues/lighthouse-poole    301
 /event/408f9c4288ed80f48bd8e5bfb57c8f49    /venues/chaplin-s-the-cellar-bar    301
 /event/355f9c4288ed80398acefab1b7e87062    /venues/bournemouth-pavilion    301
+/event/3aef9c4288ed80638bf0d65f161de8a9    /venues/conker-distillery-taproom    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1904,7 +1905,6 @@
 /event/370f9c4288ed80049379ea08ec21c36b    /venues/the-mowlem    301
 /event/404f9c4288ed80b4aa36f3014b37002c    /venues/pokesdown-gallery    301
 /event/3fef9c4288ed8033b3e6c9b2599d35cb    /venues/coda-music-and-arts-trust    301
-/event/407f9c4288ed801aa05cd658d5e34363    /venues/fine-foundation-gallery-durlston-country-park    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
