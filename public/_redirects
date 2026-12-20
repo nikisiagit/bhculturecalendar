@@ -1710,6 +1710,8 @@
 /event/355f9c4288ed80398acefab1b7e87062    /venues/bournemouth-pavilion    301
 /event/3aef9c4288ed80638bf0d65f161de8a9    /venues/conker-distillery-taproom    301
 /event/3c0f9c4288ed802eb047cb212f13705d    /venues/bournemouth-pavilion    301
+/event/3a7f9c4288ed803e9b33ecd0f3ee16f8    /venues/lighthouse-poole    301
+/event/3d6f9c4288ed8049a36fd3add151b877    /venues/canvas    301
 /event/32cf9c4288ed80969afae71fe975a743    /venues/walford-mill    301
 /event/32ef9c4288ed80cc94aac4f9d581b9df    /venues/the-gallery-upstairs-upton-country-park    301
 /event/2cdf9c4288ed80ee913af78c924fba92    /venues/pavilion-dance-south-west    301
@@ -1903,8 +1905,6 @@
 /event/40df9c4288ed80fc999de488bb1bb527    /venues/auger-collective    301
 /event/3fef9c4288ed809db5e2cb90738b3ed6    /venues/walford-mill    301
 /event/401f9c4288ed809fb0c9ea07978a1717    /venues/the-gallery-upstairs-upton-country-park    301
-/event/370f9c4288ed80049379ea08ec21c36b    /venues/the-mowlem    301
-/event/404f9c4288ed80b4aa36f3014b37002c    /venues/pokesdown-gallery    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
