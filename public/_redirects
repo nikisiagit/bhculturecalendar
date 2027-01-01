@@ -1843,6 +1843,7 @@
 /event/3aef9c4288ed803b834af0d343d25442    /venues/auger-collective    301
 /event/3aef9c4288ed80e2b9c8fc8477e1709a    /venues/aub-campus    301
 /event/3aef9c4288ed80d4b9b9e6a0e0b1a3f4    /venues/aub-campus    301
+/event/3c5f9c4288ed800fa140d34835a415ae    /venues/wimborne-community-centre    301
 /event/3aef9c4288ed80459de1def92680dba4    /venues/181-burley-rd-bh24-8de    301
 /event/3aef9c4288ed8012833afa1033d094d0    /venues/hawthorns-bh24-1nh    301
 /event/3aef9c4288ed80e6a712d03e70d217a1    /venues/30-heath-road-bh24-2py    301
@@ -1904,7 +1905,6 @@
 /event/3e4f9c4288ed80ccb357d0cbf159f38e    /venues/sandy-hill-arts    301
 /event/403f9c4288ed80a0b676d3cb31daddde    /venues/gather-dolphin-shopping-centre    301
 /event/404f9c4288ed80b1a65dd980c1b10ef5    /venues/hatch-gallery    301
-/event/40df9c4288ed80fc999de488bb1bb527    /venues/auger-collective    301
 
 # Venue aliases
 /venues/bic    /venues/bournemouth-international-centre-bic    301
